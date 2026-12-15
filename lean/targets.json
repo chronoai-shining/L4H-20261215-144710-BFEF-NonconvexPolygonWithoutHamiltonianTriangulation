@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e04b14d5dc06164f8a7e0d33f85e001fcc05cfe85ec2f8f8558dd42109edbbda",
-      "source": {
-        "revision": "f09794122f3de9225a5423dead24f03d76d49860",
-        "path": "README.md",
-        "sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780",
-        "authors": [
-          "Esther M. Arkin",
-          "Martin Held",
-          "Joseph S. B. Mitchell",
-          "Steven S. Skiena"
-        ],
-        "locator": "Problem 29, Partial and Related Results, nonconvex polygon assertion",
-        "prior_credit": "The Open Problems Project cites Esther M. Arkin, Martin Held, Joseph S. B. Mitchell and Steven S. Skiena for the planar comparison. Their account presents a polygon with no such triangulation."
-      },
       "reading": {
         "en": {
           "statement": "There exists a nonconvex simple polygon for which no triangulation on its own vertices admits an ordering of all triangles, each used exactly once, with consecutive triangles sharing a whole side.",
@@ -38,7 +23,46 @@
           "title": "没有哈密顿三角剖分的非凸多边形",
           "value": "需要证明同一个多边形的所有三角剖分都受到阻碍。仅找到一种对偶图有分支的剖分，还不能排除其他剖分。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The closing edge uses the first vertex. Nonconsecutive sides cannot touch. A triangle gives a single cell with no adjacency to check. Cells meeting at just one vertex cannot be consecutive.",
+        "correspondence": {
+          "conclusion": "No triangulation of the witness polygon admits such a spanning path.",
+          "correspondence": "The listed triangles cover precisely the region, use every boundary vertex, have pairwise intersections equal to the hulls of their common vertices and occur without repetition. Thus two common vertices mean one full edge. Conversely a Hamiltonian path orders the triangles and defines the sequence on its finite prefix.",
+          "definitions": "Each side is the convex hull of two consecutive vertices. The intersection test makes their cyclic concatenation simple. By Jordan separation the boundary, compactness and nonempty interior determine the closed bounded side. Each triangle has three affinely independent vertices.",
+          "hypotheses": "The witness is one simple polygon with nonconvex filled region. No new vertices or holes are permitted.",
+          "reviewer": "site-review-boCc5l01qEzW-HXqdtq1rZRmQyNXgXbetMZEP7lSmUw",
+          "scope": "The archive states this fact and cites the earlier paper without giving the proof. The other form records this distinction. This claim concerns simple polygons with prescribed boundary, not arbitrary point sets, and makes no claim about rendering times.",
+          "source_statement": "There exists a nonconvex simple polygon for which no triangulation on its own vertices admits an ordering of all triangles, each used exactly once, with consecutive triangles sharing a whole side."
+        },
+        "dependencies": "Real convex hulls, affine independence, topology of the plane, finite cardinalities and the Jordan curve theorem for the reading of the polygon definition. No other point of this inventory is assumed.",
+        "domains": "The first n values of a point sequence list the boundary cyclically. The compact region has exactly this polygonal boundary and nonempty interior. Its triangulation is indexed by a nonempty finite initial segment.",
+        "evidence": {
+          "audit_sha256": "d5456bc49268a764e911d1147961a331867d593a49e570bf0934805971f8d4ee",
+          "owner_pull_request": 1,
+          "proposal_sha256": "227fe79f92be8a2704160f5ddb6a207adafdb40397031338878627ae4785f84d"
+        },
+        "nonvacuity": "A simple polygon can have inward corners. Section 2 and Figure 2 of the cited manuscript give the obstruction for a nonconvex polygon.",
+        "preparer": "site-publication-f09794122f3de9225a5423dead24f03d76d49860",
+        "reviewer": "site-review-boCc5l01qEzW-HXqdtq1rZRmQyNXgXbetMZEP7lSmUw",
+        "source_sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780",
+        "target_digest": "e04b14d5dc06164f8a7e0d33f85e001fcc05cfe85ec2f8f8558dd42109edbbda"
+      },
+      "source": {
+        "authors": [
+          "Esther M. Arkin",
+          "Martin Held",
+          "Joseph S. B. Mitchell",
+          "Steven S. Skiena"
+        ],
+        "locator": "Problem 29, Partial and Related Results, nonconvex polygon assertion",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project cites Esther M. Arkin, Martin Held, Joseph S. B. Mitchell and Steven S. Skiena for the planar comparison. Their account presents a polygon with no such triangulation.",
+        "revision": "f09794122f3de9225a5423dead24f03d76d49860",
+        "sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780"
+      },
+      "state": "ready",
+      "target_digest": "e04b14d5dc06164f8a7e0d33f85e001fcc05cfe85ec2f8f8558dd42109edbbda"
     }
   }
 }
