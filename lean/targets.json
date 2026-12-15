@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-144710-BFEF-NonconvexPolygonWithoutHamiltonianTriangulation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e04b14d5dc06164f8a7e0d33f85e001fcc05cfe85ec2f8f8558dd42109edbbda",
+      "source": {
+        "revision": "f09794122f3de9225a5423dead24f03d76d49860",
+        "path": "README.md",
+        "sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780",
+        "authors": [
+          "Esther M. Arkin",
+          "Martin Held",
+          "Joseph S. B. Mitchell",
+          "Steven S. Skiena"
+        ],
+        "locator": "Problem 29, Partial and Related Results, nonconvex polygon assertion",
+        "prior_credit": "The Open Problems Project cites Esther M. Arkin, Martin Held, Joseph S. B. Mitchell and Steven S. Skiena for the planar comparison. Their account presents a polygon with no such triangulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists a nonconvex simple polygon for which no triangulation on its own vertices admits an ordering of all triangles, each used exactly once, with consecutive triangles sharing a whole side.",
+          "title": "A nonconvex polygon without a Hamiltonian triangulation",
+          "value": "The obstruction must hold for every triangulation of one polygon. A single triangulation with a branching dual would leave other choices open."
+        },
+        "zh": {
+          "statement": "存在一个非凸简单多边形，无论如何只用自身的顶点作三角剖分，都无法把所有三角形恰好各列一次并使相邻两项共享一条完整的边。",
+          "title": "没有哈密顿三角剖分的非凸多边形",
+          "value": "需要证明同一个多边形的所有三角剖分都受到阻碍。仅找到一种对偶图有分支的剖分，还不能排除其他剖分。"
+        }
+      }
+    }
+  }
 }
