@@ -1,0 +1,90 @@
+{
+  "clauses": [
+    {
+      "excerpt": "not every nonconvex polygon does",
+      "id": "type",
+      "lean_fragment": "∃ (n : ℕ) (p : ℕ → Point29) (R : Set Point29),\n    polygon29 n p R ∧ ¬ Convex ℝ R ∧ ¬ path29 n p R",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "triangulation",
+      "id": "triangulation",
+      "lean_fragment": "(∀ x, x ∈ R ↔ ∃ i < m, x ∈ convexHull ℝ (f i))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Hamiltonian",
+      "id": "order",
+      "lean_fragment": "∀ i : ℕ, i + 1 < m → (f i ∩ f (i + 1)).ncard = 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-f09794122f3de9225a5423dead24f03d76d49860",
+  "reading": {
+    "en": {
+      "contribution": "The obstruction must hold for every triangulation of one polygon. A single triangulation with a branching dual would leave other choices open.",
+      "credit": "The Open Problems Project cites Esther M. Arkin, Martin Held, Joseph S. B. Mitchell and Steven S. Skiena for the planar comparison. Their account presents a polygon with no such triangulation.",
+      "motivation": "Prescribing the boundary may force branching even though the vertices can be triangulated in their convex hull.",
+      "statement": "There exists a nonconvex simple polygon for which no triangulation on its own vertices admits an ordering of all triangles, each used exactly once, with consecutive triangles sharing a whole side.",
+      "title": "A nonconvex polygon without a Hamiltonian triangulation"
+    },
+    "zh": {
+      "contribution": "需要证明同一个多边形的所有三角剖分都受到阻碍。仅找到一种对偶图有分支的剖分，还不能排除其他剖分。",
+      "credit": "The Open Problems Project 引用 Arkin、Held、Mitchell 和 Skiena 的工作。四位作者在图二给出不能作这种剖分的多边形。",
+      "motivation": "即使能对顶点集的凸包作顺序遍历，指定非凸边界也可能迫使对偶图出现分支。",
+      "statement": "存在一个非凸简单多边形，无论如何只用自身的顶点作三角剖分，都无法把所有三角形恰好各列一次并使相邻两项共享一条完整的边。",
+      "title": "没有哈密顿三角剖分的非凸多边形"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-144710-BFEF-NonconvexPolygonWithoutHamiltonianTriangulation",
+  "review_scope": {
+    "boundary_cases": "The closing edge uses the first vertex. Nonconsecutive sides cannot touch. A triangle gives a single cell with no adjacency to check. Cells meeting at just one vertex cannot be consecutive.",
+    "correspondence": {
+      "conclusion": "No triangulation of the witness polygon admits such a spanning path.",
+      "correspondence": "The listed triangles cover precisely the region, use every boundary vertex, have pairwise intersections equal to the hulls of their common vertices and occur without repetition. Thus two common vertices mean one full edge. Conversely a Hamiltonian path orders the triangles and defines the sequence on its finite prefix.",
+      "definitions": "Each side is the convex hull of two consecutive vertices. The intersection test makes their cyclic concatenation simple. By Jordan separation the boundary, compactness and nonempty interior determine the closed bounded side. Each triangle has three affinely independent vertices.",
+      "hypotheses": "The witness is one simple polygon with nonconvex filled region. No new vertices or holes are permitted.",
+      "reviewer": "site-review-boCc5l01qEzW-HXqdtq1rZRmQyNXgXbetMZEP7lSmUw",
+      "scope": "The archive states this fact and cites the earlier paper without giving the proof. The other form records this distinction. This claim concerns simple polygons with prescribed boundary, not arbitrary point sets, and makes no claim about rendering times.",
+      "source_statement": "There exists a nonconvex simple polygon for which no triangulation on its own vertices admits an ordering of all triangles, each used exactly once, with consecutive triangles sharing a whole side."
+    },
+    "dependencies": "Real convex hulls, affine independence, topology of the plane, finite cardinalities and the Jordan curve theorem for the reading of the polygon definition. No other point of this inventory is assumed.",
+    "domains": "The first n values of a point sequence list the boundary cyclically. The compact region has exactly this polygonal boundary and nonempty interior. Its triangulation is indexed by a nonempty finite initial segment.",
+    "nonvacuity": "A simple polygon can have inward corners. Section 2 and Figure 2 of the cited manuscript give the obstruction for a nonconvex polygon.",
+    "preparer": "site-publication-f09794122f3de9225a5423dead24f03d76d49860",
+    "reviewer": "site-review-boCc5l01qEzW-HXqdtq1rZRmQyNXgXbetMZEP7lSmUw",
+    "source_sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780",
+    "target_digest": "e04b14d5dc06164f8a7e0d33f85e001fcc05cfe85ec2f8f8558dd42109edbbda"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Esther M. Arkin",
+      "Martin Held",
+      "Joseph S. B. Mitchell",
+      "Steven S. Skiena"
+    ],
+    "locator": "Problem 29, Partial and Related Results, nonconvex polygon assertion",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project cites Esther M. Arkin, Martin Held, Joseph S. B. Mitchell and Steven S. Skiena for the planar comparison. Their account presents a polygon with no such triangulation.",
+    "revision": "f09794122f3de9225a5423dead24f03d76d49860",
+    "sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780"
+  },
+  "source_digest": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780",
+  "sources": {
+    "README.md": {
+      "sha256": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.LinearAlgebra.AffineSpace.Independent\nimport Mathlib.Data.Set.Card\nimport Mathlib.Topology.Instances.Real.Lemmas\n\nabbrev Point29 := ℝ × ℝ\n\ndef side29 (n : ℕ) (p : ℕ → Point29) (i : ℕ) : Set Point29 :=\n  {p i, p ((i+1)%n)}\n\ndef polygon29 (n : ℕ) (p : ℕ → Point29) (R : Set Point29) : Prop :=\n  3 ≤ n ∧ (∀ i < n, ∀ j < n, p i = p j → i = j) ∧\n  (∀ i < n, ∀ j < n, i ≠ j →\n    convexHull ℝ (side29 n p i) ∩ convexHull ℝ (side29 n p j) =\n      convexHull ℝ (side29 n p i ∩ side29 n p j)) ∧\n  IsCompact R ∧ (interior R).Nonempty ∧\n  (∀ x, x ∈ frontier R ↔ ∃ i < n, x ∈ convexHull ℝ (side29 n p i))\n\ndef path29 (n : ℕ) (p : ℕ → Point29) (R : Set Point29) : Prop :=\n  ∃ (m : ℕ) (f : ℕ → Set Point29), 0 < m ∧\n    (∀ i < m, f i ⊆ {x | ∃ j < n, x = p j} ∧ (f i).ncard = 3 ∧\n      AffineIndependent ℝ (fun x : f i => (x : Point29))) ∧\n    (∀ j < n, ∃ i < m, p j ∈ f i) ∧\n    (∀ x, x ∈ R ↔ ∃ i < m, x ∈ convexHull ℝ (f i)) ∧\n    (∀ i < m, ∀ j < m, i ≠ j → f i ≠ f j ∧\n      convexHull ℝ (f i) ∩ convexHull ℝ (f j) = convexHull ℝ (f i ∩ f j)) ∧\n    ∀ i : ℕ, i + 1 < m → (f i ∩ f (i + 1)).ncard = 2\n\ndef wishpool_target_prop : Prop :=\n  ∃ (n : ℕ) (p : ℕ → Point29) (R : Set Point29),\n    polygon29 n p R ∧ ¬ Convex ℝ R ∧ ¬ path29 n p R\n",
+    "state": "preparing",
+    "target_digest": "e04b14d5dc06164f8a7e0d33f85e001fcc05cfe85ec2f8f8558dd42109edbbda"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "三角形围出的紧区域必凸，因此不会用三点取得伪反例。",
+      "clause": "type",
+      "conclusion": "存在这个非凸区域是主张的一部分，未将任意非凸区域都排除。",
+      "definitions": "循环取后继闭合折线，边只在公共端点相接，紧区域有内部且边界正是折线。",
+      "dependencies": "顶点互异和边的交面规则排除交叉，紧性排除取无界外侧。",
+      "hypotheses": "要求区域本身不凸，同时保留单条无自交边界的条件。",
+      "nonvacuity": "作者稿图二实线给出简单六边形，虚线切去三个突出的耳部。",
+      "quantifiers": "同时选取顶点数、前缀顶点序列和满足条件的一个具体区域。",
+      "scope_and_credit": "存档引文后半句否定全称命题，作者稿第二节说明只需一例。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一条错误的对角线不能作反例，需要排除所有其他合格选择。",
+      "clause": "triangulation",
+      "conclusion": "否定的是存在一种可遍历剖分，仍允许存在没有这种次序的剖分。",
+      "definitions": "覆盖等价式逐点成立，排除了漏掉凹角或越出多边形的三角形。",
+      "dependencies": "检查作者稿图二实线路径的线段相交与中点位置，其余六条对角线均越界。",
+      "hypotheses": "三角形来源仅限边界顶点，禁止额外插点，且各单元均非退化。",
+      "nonvacuity": "按图二路径从零编号，仅零二、零四、二四三条内对角线合法，三条都必须用。",
+      "quantifiers": "否定覆盖所有可能的正整数长度以及全部三角形序列。",
+      "scope_and_credit": "正文第三页和第四页图二共同给出了这项书面反例。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一棵有三个叶子的树无法有哈密顿路径，因为一条路径只有两个端点。",
+      "clause": "order",
+      "conclusion": "存在一个区域使所有剖分均不具备贯穿整个对偶图的路径。",
+      "definitions": "序列各项两两不同，且相邻项恰好共享两个顶点。",
+      "dependencies": "三片耳部在对偶图中各只有一个邻点，因此每片都须是路径端点。",
+      "hypotheses": "交面规则使共享两点必为一条完整公共边，单点接触不算一步。",
+      "nonvacuity": "该六边形的唯一剖分有四片，中心片连接三片互不邻接的耳片。",
+      "quantifiers": "每个相邻下标都需共享整条边，整体否定排除了所有这样的枚举。",
+      "scope_and_credit": "反例来自作者稿图二，存档只引述结论，分类符合该版本。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "227fe79f92be8a2704160f5ddb6a207adafdb40397031338878627ae4785f84d",
+  "repository": "lean4human/L4H-20261215-144710-BFEF-NonconvexPolygonWithoutHamiltonianTriangulation",
+  "reviewer_operation": "site-review-boCc5l01qEzW-HXqdtq1rZRmQyNXgXbetMZEP7lSmUw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "存档的否定判断要求存在至少一个非凸简单多边形，无论怎样选取剖分都无法按整边相邻逐一经过所有三角形。整个有序剖分谓词处于否定号内。作者稿图二的六边形强制中心三角形与三个外耳，故有直接见证。",
+  "source_digest": "b6f313e4a34dbda968af2d391848e200719452dc229d056faee43d2ce9b3b780",
+  "target_id": "proposition"
+}
